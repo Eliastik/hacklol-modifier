@@ -1,4 +1,4 @@
-FROM php:8.5-fpm-alpine3.24
+FROM php:8.5-fpm-alpine3.25
 
 ENV MUSL_LOCPATH="/usr/share/i18n/locales/musl"
 

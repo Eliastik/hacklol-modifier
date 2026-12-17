@@ -410,7 +410,7 @@ The app name is editable by modifying the files www/config.php and www/hacklol-m
 
 ### Changelog
 
-* Version 1.4.1 REV7 (10/1/2026) :
+* Version 1.4.1 REV7 (10/1/2026):
     - Updated dependencies (including Electron for the Windows/Linux version)
 
 * Version 1.4.1 REV6 (07/19/2026):
